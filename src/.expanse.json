@@ -1,0 +1,235 @@
+{
+  "objects": {
+    "47699d9e-18a5-4f88-a4f9-b8be92e8f74a": {
+      "components": {},
+      "geometry": null,
+      "id": "47699d9e-18a5-4f88-a4f9-b8be92e8f74a",
+      "light": {
+        "type": "ambient"
+      },
+      "material": null,
+      "name": "Ambient Light",
+      "position": [
+        10,
+        5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "order": 0.4038940050501252
+    },
+    "a608ddd9-9379-464d-966f-5d8d8674c83c": {
+      "camera": {
+        "type": "perspective",
+        "xr": {
+          "desktop": "disabled",
+          "xrCameraType": "world",
+          "headset": "disabled",
+          "phone": "AR",
+          "world": {
+            "enableVps": true
+          }
+        }
+      },
+      "components": {},
+      "geometry": null,
+      "id": "a608ddd9-9379-464d-966f-5d8d8674c83c",
+      "material": null,
+      "name": "Camera",
+      "position": [
+        0,
+        5.848828231225997,
+        8.951069894155014
+      ],
+      "rotation": [
+        -2.2030994446848444e-17,
+        0.970664096682128,
+        -0.2404396211365097,
+        -5.713173665988398e-17
+      ],
+      "scale": [
+        0.9999998646558032,
+        0.9999999931513278,
+        0.9999998715044741
+      ],
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "order": 1.0308214152219775
+    },
+    "ac1989e3-3b71-49e2-a05f-e682aeb18c36": {
+      "components": {},
+      "geometry": null,
+      "id": "ac1989e3-3b71-49e2-a05f-e682aeb18c36",
+      "light": {
+        "intensity": 1,
+        "type": "directional"
+      },
+      "material": null,
+      "name": "Directional Light",
+      "position": [
+        20,
+        20,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "order": 0.6644431107322474,
+      "hidden": false
+    },
+    "dde10eec-53a5-4513-8e63-152317749c25": {
+      "id": "dde10eec-53a5-4513-8e63-152317749c25",
+      "position": [
+        0.4719728566528635,
+        2.6706641693561153,
+        -10.005843536043718
+      ],
+      "rotation": [
+        -0.7071067811865476,
+        -1.2325951644078305e-32,
+        1.2325951644078305e-32,
+        0.7071067811865475
+      ],
+      "scale": [
+        10,
+        10,
+        10
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "3569cfbf-2fbd-43aa-903b-0a10542180ba",
+      "components": {},
+      "name": "Image Target",
+      "imageTarget": {
+        "name": "main-target"
+      },
+      "order": 2.8334601293424955
+    },
+    "3569cfbf-2fbd-43aa-903b-0a10542180ba": {
+      "id": "3569cfbf-2fbd-43aa-903b-0a10542180ba",
+      "position": [
+        0,
+        -20,
+        1.6751389964741583
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "Map",
+      "map": {
+        "latitude": 37.7955281,
+        "longitude": -122.3934225,
+        "targetEntity": {
+          "type": "entity",
+          "id": ""
+        },
+        "radius": 500,
+        "spawnLocations": false,
+        "useGps": true
+      },
+      "mapTheme": {
+        "landColor": "#AEC988",
+        "buildingColor": "#EFEFEA",
+        "buildingOpacity": 0.4,
+        "parkColor": "#80B063",
+        "parkingColor": "#84A172",
+        "roadColor": "#DCE1DE",
+        "sandColor": "#AC92A6",
+        "transitColor": "#F9F8C7",
+        "waterColor": "#A0D3D3"
+      },
+      "order": 4.7669328827748485
+    },
+    "40ab168e-7a17-4c22-81a4-1341bb5db392": {
+      "id": "40ab168e-7a17-4c22-81a4-1341bb5db392",
+      "position": [
+        0.144,
+        0.055,
+        0
+      ],
+      "rotation": [
+        0.4999999999999999,
+        0.5,
+        0.5,
+        0.5000000000000001
+      ],
+      "scale": [
+        0.105,
+        0.105,
+        0.105
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "dde10eec-53a5-4513-8e63-152317749c25",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/Modelo optimizado.glb"
+        },
+        "animationClip": "*",
+        "loop": true
+      },
+      "name": "Modelo optimizado.glb",
+      "order": -1.8154025649925414
+    }
+  },
+  "spaces": {
+    "88453035-dc0f-486d-868a-8ff7c2fda864": {
+      "id": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "name": "Default",
+      "activeCamera": "a608ddd9-9379-464d-966f-5d8d8674c83c",
+      "reflections": {
+        "type": "url",
+        "url": "https://cdn.8thwall.com/web/assets/envmap/basic_env_map-m9hqpneh.jpg"
+      },
+      "sky": {
+        "type": "gradient",
+        "style": "linear",
+        "colors": [
+          "#3b3d78",
+          "#0F0E1A"
+        ]
+      },
+      "fog": null
+    }
+  },
+  "entrySpaceId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+  "runtimeVersion": {
+    "type": "version",
+    "level": "major",
+    "major": 2,
+    "minor": 0,
+    "patch": 0
+  }
+}

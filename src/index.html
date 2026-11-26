@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #000;
+    }
+    /* El feed de camara debe cubrir siempre toda la pantalla */
+    #camerafeed {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+
+  <title>WebAR Image Target Viewer</title>
+  <meta itemprop="name" content="WebAR Image Target Viewer">
+  <meta name="twitter:title" content="WebAR Image Target Viewer">
+  <meta property="og:title" content="WebAR Image Target Viewer">
+  <meta property="og:site_name" content="WebAR Image Target Viewer">
+  <meta name="description" content="Apunta la cámara a la imagen y descubre el contenido 3D.">
+  <meta itemprop="description" content="Apunta la cámara a la imagen y descubre el contenido 3D.">
+  <meta property="og:description" content="Apunta la cámara a la imagen y descubre el contenido 3D.">
+  <meta name="twitter:description" content="Apunta la cámara a la imagen y descubre el contenido 3D.">
+  <script src="./assets/env.js"></script>
+  <script crossorigin="anonymous" src="./external/runtime/runtime.js"></script>
+  <script crossorigin="anonymous" src="./external/xr/xr.js" async="true" data-preload-chunks="slam">
+  </script> 
+  <script src="//cdn.8thwall.com/web/xrextras/xrextras.js"></script>
+  <script src="//cdn.8thwall.com/web/landing-page/landing-page.js"></script>
+
+</head>
+
+<body>
+
+<script src="bundle.js"></script>
+
+</body>
+
+</html>
